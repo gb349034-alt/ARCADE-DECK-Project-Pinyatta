@@ -1,0 +1,6 @@
+{
+  "name": "Arcade Desk",
+  "description": "Minimal showroom-style Android home launcher with up to 8 glowing squircle tiles, custom image/GIF/video icons, app duplication, controller navigation, and scrollable All Apps mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
